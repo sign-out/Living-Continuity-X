@@ -1,0 +1,3 @@
+LCX 6.4.3: seven native idle gates, fail-open phase resets, indexed deadlines, revision-driven group projections, bounded event suffix processing with unseen backlog retention, hot-actor priority and rotating maintenance. 718 -> 665 scripted executions over 12 mock turns.
+
+Both candidates add two native-only reset triggers and no recurring scripts. Existing smoke and quest-queue tests plus 19 targeted event-driven assertions pass across the two cores. Phase snapshot means late work may wait until the next eligible phase; periodic audits recover unannounced changes. No live Studio import or execution-budget validation yet. Draft review candidate; main unchanged.
