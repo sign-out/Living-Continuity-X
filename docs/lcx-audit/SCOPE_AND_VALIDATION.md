@@ -1,0 +1,6 @@
+# Coverage and candidate checks
+
+- Public Git: 24 distinct LCX JSON blobs across 29 reachable commits and 13 advertised refs. The three downloadable release assets have two advertised SHA-256 digests; both digests match blobs already in the public inventory. No release was replaced.
+- Private sources: screened metadata for 4,894 Library entries in candidate formats. Of 2,950 selected records, 2,942 materialized. The private report lists embedded profiles, source duplicates, branch matches, and scan exclusions. No private world exports, save payloads, identifying metadata, or host scripts are included in this repository.
+- Candidate: three Python release-safety tests and two Node regression suites passed. All 81 nonempty V37 trigger scripts compiled. A structural comparison using the available V37 world codec snapshot returned the same seven diagnostics for the base template and candidate: five world sections absent in the overlay and two pre-existing null score bounds. This is a zero-delta comparison, not a clean full-world validation.
+- Voyage Studio install, runtime latency, V39 behavior, and live save/reload were not tested. The published historical export and default branch are unchanged.

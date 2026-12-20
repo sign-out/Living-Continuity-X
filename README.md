@@ -8,4 +8,7 @@ The [November 3 Voyage export](exports/LCX_Voyage_2026-11-03.json) is a **full s
 
 See the [release notes](docs/releases/2026-11-03.md) or [GitHub releases](https://github.com/sign-out/Living-Continuity-X/releases).
 
-Static verification: `python -m unittest discover -s tests -p 'test_*.py' -v`. Test actual runtime behavior separately in Voyage Studio.
+Static verification: `python -m unittest discover -s tests -p 'test_*.py' -v`.
+
+Local context-ranking regression tests: `node --test tests/context_relevance.mjs` (Node.js 20+).
+These run the embedded scripts against synthetic fixtures; test live behavior separately in Voyage Studio.

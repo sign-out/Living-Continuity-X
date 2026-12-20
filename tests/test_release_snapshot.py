@@ -12,7 +12,26 @@ class LCXReleaseTests(unittest.TestCase):
         cls.source = load("exports/LCX_Voyage_2026-11-03.json")
     def test_runtime_matches_voyage_source(self):
         self.assertEqual(self.mod["heroesVersion"], 37)
-        self.assertEqual(self.mod["triggerDefinitions"], self.source["triggerDefinitions"])
+        mod = self.mod["triggerDefinitions"]
+        source = self.source["triggerDefinitions"]
+        self.assertEqual(mod.keys(), source.keys())
+        self.assertEqual(
+            {k: v for k, v in mod.items() if k != "lcx_context_relevance"},
+            {k: v for k, v in source.items() if k != "lcx_context_relevance"},
+        )
+        # Only the ranking/selection block may differ from the dated source.
+        def outside_ranking(trigger, ranking_start):
+            prefix, ranking_and_tail = trigger["script"].split(ranking_start, 1)
+            _, tail = ranking_and_tail.split("if(psel.length)", 1)
+            return prefix, tail
+        self.assertEqual(
+            outside_ranking(mod["lcx_context_relevance"], "const ranked=promises.map("),
+            outside_ranking(source["lcx_context_relevance"], "promises.sort("),
+        )
+        def metadata(trigger):
+            return {k: v for k, v in trigger.items() if k != "script"}
+        self.assertEqual(metadata(mod["lcx_context_relevance"]),
+                         metadata(source["lcx_context_relevance"]))
         self.assertEqual(len(self.mod["triggerDefinitions"]), 86)
         self.assertEqual(self.mod["aiInstructions"], self.source["aiInstructions"])
         self.assertEqual(len(self.mod["aiInstructions"]), 15)

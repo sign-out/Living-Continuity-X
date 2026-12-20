@@ -1,0 +1,898 @@
+{
+  "repository": "https://github.com/sign-out/Living-Continuity-X",
+  "commits": 29,
+  "refs": {
+    "refs/heads/feature/obstacle-gated-positive-capabilities": "89d0e0d02fcab1c07bfcf61ce9040cb36f22efd2",
+    "refs/heads/lcx/native-clock-compat-2026-11": "2e03d400c8f9bfe88b93463214a2938bd1df7801",
+    "refs/heads/main": "992013ce961b5f6ee84001170461b4eacb7afe95",
+    "refs/heads/review/alpha-38-7-reconciliation-20261128": "58bf010d4e22d7f5cca05d7197d1f7337b3e3305",
+    "refs/heads/review/v39-compatibility-20261214": "8388b3e377c716c8fdd0c0d6c1849ae9481144da",
+    "refs/pull/1/head": "2e03d400c8f9bfe88b93463214a2938bd1df7801",
+    "refs/pull/1/merge": "2df66c73a2a1738612c29deb792314b52241ae1b",
+    "refs/pull/2/head": "89d0e0d02fcab1c07bfcf61ce9040cb36f22efd2",
+    "refs/pull/2/merge": "1f52a899d57aef9878257e54ddf646ff933b7184",
+    "refs/pull/3/head": "58bf010d4e22d7f5cca05d7197d1f7337b3e3305",
+    "refs/pull/3/merge": "a71ce7c48ce0f84671e180269e0cf6320e7f7f05",
+    "refs/tags/init": "b7bd5fa23a9158cc303242c85a609d48f568992f",
+    "refs/tags/v2026.11.03": "992013ce961b5f6ee84001170461b4eacb7afe95"
+  },
+  "unique_artifacts": 24,
+  "artifacts": [
+    {
+      "blob": "3dbd2cdf0a16254d198a8f82b9ff30e7979ea389",
+      "sha256": "ecdda2ce93ec26b7b1660d1be6202f38cdb255b1b7a64e25cd1648eb092e219b",
+      "bytes": 422294,
+      "engine": 37,
+      "revision": null,
+      "triggers": 86,
+      "scripted": 81,
+      "occurrences": [
+        {
+          "commit": "8388b3e377c716c8fdd0c0d6c1849ae9481144da",
+          "date": "2026-12-14",
+          "summary": "Allow opt-in host channel policy before LCX initialization/recovery",
+          "path": "LCX.json"
+        },
+        {
+          "commit": "327d4c69cd0b52f2295a8994ed1098df05df4186",
+          "date": "2026-12-14",
+          "summary": "Add opt-in per-player channel admission policy for LCX knowledge acquisition",
+          "path": "LCX.json"
+        },
+        {
+          "commit": "4829aded753801c294cf9ca5e298201d0c335ab1",
+          "date": "2026-12-14",
+          "summary": "Add V39 revision 9 continuity mod review candidate; preserve runtime trigger bodies",
+          "path": "LCX.json"
+        },
+        {
+          "commit": "a71ce7c48ce0f84671e180269e0cf6320e7f7f05",
+          "date": "2026-11-29",
+          "summary": "Merge 58bf010d4e22d7f5cca05d7197d1f7337b3e3305 into 992013ce961b5f6ee84001170461b4eacb7afe95",
+          "path": "LCX.json"
+        },
+        {
+          "commit": "58bf010d4e22d7f5cca05d7197d1f7337b3e3305",
+          "date": "2026-11-29",
+          "summary": "Candidate 6.4.7+7.e68fc421: companion character development and evidence maintenance",
+          "path": "LCX.json"
+        },
+        {
+          "commit": "a3555a2aff4747645a8ad409a51f482628c8b4a4",
+          "date": "2026-11-28",
+          "summary": "Candidate 6.4.6: native actor discovery and capsule freshness",
+          "path": "LCX.json"
+        },
+        {
+          "commit": "9f32bacda69c421d1bc547d3bca268b2eb326190",
+          "date": "2026-11-28",
+          "summary": "Candidate 6.4.5: eager forecast lifecycle and overlap repairs",
+          "path": "LCX.json"
+        },
+        {
+          "commit": "c326fd7f7af41c1d07fa6746926fbf4648607ee6",
+          "date": "2026-11-28",
+          "summary": "Candidate 6.4.4: live battery reliability follow-up",
+          "path": "LCX.json"
+        },
+        {
+          "commit": "d77326f24f1f2c2f150cf29bd1c6ddf907af3420",
+          "date": "2026-11-28",
+          "summary": "Convert idle polling to recoverable event-driven scheduling",
+          "path": "LCX.json"
+        },
+        {
+          "commit": "c2684b9bc446eff9dc20e3fb18a2a86fdf87fd30",
+          "date": "2026-11-28",
+          "summary": "Port Fallout readback refinements and integrate native array refresh contract",
+          "path": "LCX.json"
+        },
+        {
+          "commit": "99ce630ac9a6785bafa20c6e4120d0c0c028770e",
+          "date": "2026-11-28",
+          "summary": "Add reconciled Alpha 38.7 review candidate and legacy-shaped comparison export",
+          "path": "LCX.json"
+        },
+        {
+          "commit": "992013ce961b5f6ee84001170461b4eacb7afe95",
+          "date": "2026-11-03",
+          "summary": "chore(release): synchronize LCX Voyage source for v2026.11.03",
+          "path": "LCX.json"
+        },
+        {
+          "commit": "b7bd5fa23a9158cc303242c85a609d48f568992f",
+          "date": "2026-10-26",
+          "summary": "Rename LCX_x_Oct2026_Compatible.json to LCX.json",
+          "path": "LCX.json"
+        },
+        {
+          "commit": "842fc19117da430de7c0be924ec55ebbc1c28a9f",
+          "date": "2026-10-26",
+          "summary": "init",
+          "path": "LCX_x_Oct2026_Compatible.json"
+        }
+      ],
+      "paths": [
+        "LCX.json",
+        "LCX_x_Oct2026_Compatible.json"
+      ],
+      "ref_tips": [
+        "refs/heads/main",
+        "refs/heads/review/alpha-38-7-reconciliation-20261128",
+        "refs/heads/review/v39-compatibility-20261214",
+        "refs/pull/3/head",
+        "refs/pull/3/merge",
+        "refs/tags/init",
+        "refs/tags/v2026.11.03"
+      ]
+    },
+    {
+      "blob": "dfd85c563631702552ddfcfcc47360fc844a4fe1",
+      "sha256": "aceb6621eb91741a8327fcba8793a358d9304667f6ff3b37bcdef7e5eca87e23",
+      "bytes": 456029,
+      "engine": 37,
+      "revision": null,
+      "triggers": 86,
+      "scripted": 76,
+      "occurrences": [
+        {
+          "commit": "8388b3e377c716c8fdd0c0d6c1849ae9481144da",
+          "date": "2026-12-14",
+          "summary": "Allow opt-in host channel policy before LCX initialization/recovery",
+          "path": "candidates/2026-11-28/LCX.json"
+        },
+        {
+          "commit": "327d4c69cd0b52f2295a8994ed1098df05df4186",
+          "date": "2026-12-14",
+          "summary": "Add opt-in per-player channel admission policy for LCX knowledge acquisition",
+          "path": "candidates/2026-11-28/LCX.json"
+        },
+        {
+          "commit": "4829aded753801c294cf9ca5e298201d0c335ab1",
+          "date": "2026-12-14",
+          "summary": "Add V39 revision 9 continuity mod review candidate; preserve runtime trigger bodies",
+          "path": "candidates/2026-11-28/LCX.json"
+        },
+        {
+          "commit": "a71ce7c48ce0f84671e180269e0cf6320e7f7f05",
+          "date": "2026-11-29",
+          "summary": "Merge 58bf010d4e22d7f5cca05d7197d1f7337b3e3305 into 992013ce961b5f6ee84001170461b4eacb7afe95",
+          "path": "candidates/2026-11-28/LCX.json"
+        },
+        {
+          "commit": "58bf010d4e22d7f5cca05d7197d1f7337b3e3305",
+          "date": "2026-11-29",
+          "summary": "Candidate 6.4.7+7.e68fc421: companion character development and evidence maintenance",
+          "path": "candidates/2026-11-28/LCX.json"
+        }
+      ],
+      "paths": [
+        "candidates/2026-11-28/LCX.json"
+      ],
+      "ref_tips": [
+        "refs/heads/review/alpha-38-7-reconciliation-20261128",
+        "refs/heads/review/v39-compatibility-20261214",
+        "refs/pull/3/head",
+        "refs/pull/3/merge"
+      ]
+    },
+    {
+      "blob": "ac225642b2acb0647b42bde93706ec66d6d32ee7",
+      "sha256": "07178299d37371d50217fc2d99776352e123469c43267cb56d9532667214332f",
+      "bytes": 479944,
+      "engine": 38,
+      "revision": 7,
+      "triggers": 86,
+      "scripted": 76,
+      "occurrences": [
+        {
+          "commit": "8388b3e377c716c8fdd0c0d6c1849ae9481144da",
+          "date": "2026-12-14",
+          "summary": "Allow opt-in host channel policy before LCX initialization/recovery",
+          "path": "candidates/2026-11-28/LCX_Alpha_38_7.json"
+        },
+        {
+          "commit": "327d4c69cd0b52f2295a8994ed1098df05df4186",
+          "date": "2026-12-14",
+          "summary": "Add opt-in per-player channel admission policy for LCX knowledge acquisition",
+          "path": "candidates/2026-11-28/LCX_Alpha_38_7.json"
+        },
+        {
+          "commit": "4829aded753801c294cf9ca5e298201d0c335ab1",
+          "date": "2026-12-14",
+          "summary": "Add V39 revision 9 continuity mod review candidate; preserve runtime trigger bodies",
+          "path": "candidates/2026-11-28/LCX_Alpha_38_7.json"
+        },
+        {
+          "commit": "a71ce7c48ce0f84671e180269e0cf6320e7f7f05",
+          "date": "2026-11-29",
+          "summary": "Merge 58bf010d4e22d7f5cca05d7197d1f7337b3e3305 into 992013ce961b5f6ee84001170461b4eacb7afe95",
+          "path": "candidates/2026-11-28/LCX_Alpha_38_7.json"
+        },
+        {
+          "commit": "58bf010d4e22d7f5cca05d7197d1f7337b3e3305",
+          "date": "2026-11-29",
+          "summary": "Candidate 6.4.7+7.e68fc421: companion character development and evidence maintenance",
+          "path": "candidates/2026-11-28/LCX_Alpha_38_7.json"
+        }
+      ],
+      "paths": [
+        "candidates/2026-11-28/LCX_Alpha_38_7.json"
+      ],
+      "ref_tips": [
+        "refs/heads/review/alpha-38-7-reconciliation-20261128",
+        "refs/heads/review/v39-compatibility-20261214",
+        "refs/pull/3/head",
+        "refs/pull/3/merge"
+      ]
+    },
+    {
+      "blob": "1384f95e55fb8af8e32ad34d452fe85280291f54",
+      "sha256": "490d76e1b85436dd5d1c943cb57ff16c5b701ba742351ac7f7a85de7c53d0f25",
+      "bytes": 482882,
+      "engine": 39,
+      "revision": 9,
+      "triggers": 86,
+      "scripted": 76,
+      "occurrences": [
+        {
+          "commit": "8388b3e377c716c8fdd0c0d6c1849ae9481144da",
+          "date": "2026-12-14",
+          "summary": "Allow opt-in host channel policy before LCX initialization/recovery",
+          "path": "candidates/2026-12-14/LCX_V39.json"
+        }
+      ],
+      "paths": [
+        "candidates/2026-12-14/LCX_V39.json"
+      ],
+      "ref_tips": [
+        "refs/heads/review/v39-compatibility-20261214"
+      ]
+    },
+    {
+      "blob": "1175bd0e5ce142f2072f4803305189e8b5d732ea",
+      "sha256": "c67070048b6ec265cf55552582d78b4bbd099da8954562ad69ca7ff3c9cf3222",
+      "bytes": 466183,
+      "engine": 37,
+      "revision": null,
+      "triggers": 86,
+      "scripted": 81,
+      "occurrences": [
+        {
+          "commit": "8388b3e377c716c8fdd0c0d6c1849ae9481144da",
+          "date": "2026-12-14",
+          "summary": "Allow opt-in host channel policy before LCX initialization/recovery",
+          "path": "exports/LCX_Voyage_2026-11-03.json"
+        },
+        {
+          "commit": "327d4c69cd0b52f2295a8994ed1098df05df4186",
+          "date": "2026-12-14",
+          "summary": "Add opt-in per-player channel admission policy for LCX knowledge acquisition",
+          "path": "exports/LCX_Voyage_2026-11-03.json"
+        },
+        {
+          "commit": "4829aded753801c294cf9ca5e298201d0c335ab1",
+          "date": "2026-12-14",
+          "summary": "Add V39 revision 9 continuity mod review candidate; preserve runtime trigger bodies",
+          "path": "exports/LCX_Voyage_2026-11-03.json"
+        },
+        {
+          "commit": "a71ce7c48ce0f84671e180269e0cf6320e7f7f05",
+          "date": "2026-11-29",
+          "summary": "Merge 58bf010d4e22d7f5cca05d7197d1f7337b3e3305 into 992013ce961b5f6ee84001170461b4eacb7afe95",
+          "path": "exports/LCX_Voyage_2026-11-03.json"
+        },
+        {
+          "commit": "58bf010d4e22d7f5cca05d7197d1f7337b3e3305",
+          "date": "2026-11-29",
+          "summary": "Candidate 6.4.7+7.e68fc421: companion character development and evidence maintenance",
+          "path": "exports/LCX_Voyage_2026-11-03.json"
+        },
+        {
+          "commit": "a3555a2aff4747645a8ad409a51f482628c8b4a4",
+          "date": "2026-11-28",
+          "summary": "Candidate 6.4.6: native actor discovery and capsule freshness",
+          "path": "exports/LCX_Voyage_2026-11-03.json"
+        },
+        {
+          "commit": "9f32bacda69c421d1bc547d3bca268b2eb326190",
+          "date": "2026-11-28",
+          "summary": "Candidate 6.4.5: eager forecast lifecycle and overlap repairs",
+          "path": "exports/LCX_Voyage_2026-11-03.json"
+        },
+        {
+          "commit": "c326fd7f7af41c1d07fa6746926fbf4648607ee6",
+          "date": "2026-11-28",
+          "summary": "Candidate 6.4.4: live battery reliability follow-up",
+          "path": "exports/LCX_Voyage_2026-11-03.json"
+        },
+        {
+          "commit": "d77326f24f1f2c2f150cf29bd1c6ddf907af3420",
+          "date": "2026-11-28",
+          "summary": "Convert idle polling to recoverable event-driven scheduling",
+          "path": "exports/LCX_Voyage_2026-11-03.json"
+        },
+        {
+          "commit": "c2684b9bc446eff9dc20e3fb18a2a86fdf87fd30",
+          "date": "2026-11-28",
+          "summary": "Port Fallout readback refinements and integrate native array refresh contract",
+          "path": "exports/LCX_Voyage_2026-11-03.json"
+        },
+        {
+          "commit": "99ce630ac9a6785bafa20c6e4120d0c0c028770e",
+          "date": "2026-11-28",
+          "summary": "Add reconciled Alpha 38.7 review candidate and legacy-shaped comparison export",
+          "path": "exports/LCX_Voyage_2026-11-03.json"
+        },
+        {
+          "commit": "2df66c73a2a1738612c29deb792314b52241ae1b",
+          "date": "2026-11-22",
+          "summary": "Merge 2e03d400c8f9bfe88b93463214a2938bd1df7801 into 992013ce961b5f6ee84001170461b4eacb7afe95",
+          "path": "exports/LCX_Voyage_2026-11-03.json"
+        },
+        {
+          "commit": "1f52a899d57aef9878257e54ddf646ff933b7184",
+          "date": "2026-11-21",
+          "summary": "Merge 89d0e0d02fcab1c07bfcf61ce9040cb36f22efd2 into 992013ce961b5f6ee84001170461b4eacb7afe95",
+          "path": "exports/LCX_Voyage_2026-11-03.json"
+        },
+        {
+          "commit": "89d0e0d02fcab1c07bfcf61ce9040cb36f22efd2",
+          "date": "2026-11-21",
+          "summary": "Prepare draft prerelease notes for obstacle-gated positive practice preview",
+          "path": "exports/LCX_Voyage_2026-11-03.json"
+        },
+        {
+          "commit": "93469de9ffe1a18cb5f95f6d45f840f34ada11fa",
+          "date": "2026-11-21",
+          "summary": "Match LCX native player-scoped attribution trigger names in regression tests",
+          "path": "exports/LCX_Voyage_2026-11-03.json"
+        },
+        {
+          "commit": "3a9c586fdeec39fbee3a68d60aae033ce2a639c4",
+          "date": "2026-11-21",
+          "summary": "Correct deduplication assertion to match practice registry implementation",
+          "path": "exports/LCX_Voyage_2026-11-03.json"
+        },
+        {
+          "commit": "9aeb818f730c26c18a7e229df7a8321cf0c3adff",
+          "date": "2026-11-21",
+          "summary": "Add static regression checks for native attribution and positive practice continuity",
+          "path": "exports/LCX_Voyage_2026-11-03.json"
+        },
+        {
+          "commit": "81d55450e8e356d4601115bafe5781c3b9839db8",
+          "date": "2026-11-21",
+          "summary": "Retrieve relevant practice alongside demonstrated capabilities without multiplayer private-data leakage",
+          "path": "exports/LCX_Voyage_2026-11-03.json"
+        },
+        {
+          "commit": "40830f3e08582f9cdce054ab4a8a4fda97678943",
+          "date": "2026-11-21",
+          "summary": "Document tournament decision, practice evidence contract, and multiplayer regression matrix",
+          "path": "exports/LCX_Voyage_2026-11-03.json"
+        },
+        {
+          "commit": "abbcd799e88f13c972366fd05d46d936d26fc6ad",
+          "date": "2026-11-21",
+          "summary": "Persist confirmed failed attempts as idempotent positive practice alongside successful capabilities",
+          "path": "exports/LCX_Voyage_2026-11-03.json"
+        },
+        {
+          "commit": "cb97db73257ee6ebfdce881da40e0077e079ae72",
+          "date": "2026-11-21",
+          "summary": "Document native player-scoped attribution and unresolved script actor-ID boundary",
+          "path": "exports/LCX_Voyage_2026-11-03.json"
+        },
+        {
+          "commit": "990c6c2617263dffa29ff2ddc1a523be3a6461da",
+          "date": "2026-11-21",
+          "summary": "Document LCX design tournament, LC lessons, integration, and regression matrix",
+          "path": "exports/LCX_Voyage_2026-11-03.json"
+        },
+        {
+          "commit": "a9deff093af0a0b3707fb63025321d5fd122fe09",
+          "date": "2026-11-21",
+          "summary": "Add obstacle gate and privacy-aware positive capability continuity",
+          "path": "exports/LCX_Voyage_2026-11-03.json"
+        },
+        {
+          "commit": "2e03d400c8f9bfe88b93463214a2938bd1df7801",
+          "date": "2026-11-17",
+          "summary": "Preserve excess initial native-day catch-up as pending LCX time debt",
+          "path": "exports/LCX_Voyage_2026-11-03.json"
+        },
+        {
+          "commit": "cb1876a02f80e7c5a75740ba29bdd2243d489a63",
+          "date": "2026-11-17",
+          "summary": "Add native Voyage time compatibility bridge to LCX (preview)",
+          "path": "exports/LCX_Voyage_2026-11-03.json"
+        },
+        {
+          "commit": "992013ce961b5f6ee84001170461b4eacb7afe95",
+          "date": "2026-11-03",
+          "summary": "chore(release): synchronize LCX Voyage source for v2026.11.03",
+          "path": "exports/LCX_Voyage_2026-11-03.json"
+        }
+      ],
+      "paths": [
+        "exports/LCX_Voyage_2026-11-03.json"
+      ],
+      "ref_tips": [
+        "refs/heads/feature/obstacle-gated-positive-capabilities",
+        "refs/heads/lcx/native-clock-compat-2026-11",
+        "refs/heads/main",
+        "refs/heads/review/alpha-38-7-reconciliation-20261128",
+        "refs/heads/review/v39-compatibility-20261214",
+        "refs/pull/1/head",
+        "refs/pull/1/merge",
+        "refs/pull/2/head",
+        "refs/pull/2/merge",
+        "refs/pull/3/head",
+        "refs/pull/3/merge",
+        "refs/tags/v2026.11.03"
+      ]
+    },
+    {
+      "blob": "ce3aee261532f90035a3b7ee63b5840c9c0c3134",
+      "sha256": "5c7e8c4874e5594dd49258794b57a3be55a0feb4ae9e49d95827868ce5543ced",
+      "bytes": 482844,
+      "engine": 39,
+      "revision": 9,
+      "triggers": 86,
+      "scripted": 76,
+      "occurrences": [
+        {
+          "commit": "327d4c69cd0b52f2295a8994ed1098df05df4186",
+          "date": "2026-12-14",
+          "summary": "Add opt-in per-player channel admission policy for LCX knowledge acquisition",
+          "path": "candidates/2026-12-14/LCX_V39.json"
+        }
+      ],
+      "paths": [
+        "candidates/2026-12-14/LCX_V39.json"
+      ],
+      "ref_tips": []
+    },
+    {
+      "blob": "2ff1eb5b6b0d0ec6ec4092003515a2de6227b25e",
+      "sha256": "e3ae0c99581708d09a3fe50ec100f2df58f418810d832ef674b2045af8aba531",
+      "bytes": 482314,
+      "engine": 39,
+      "revision": 9,
+      "triggers": 86,
+      "scripted": 76,
+      "occurrences": [
+        {
+          "commit": "4829aded753801c294cf9ca5e298201d0c335ab1",
+          "date": "2026-12-14",
+          "summary": "Add V39 revision 9 continuity mod review candidate; preserve runtime trigger bodies",
+          "path": "candidates/2026-12-14/LCX_V39.json"
+        }
+      ],
+      "paths": [
+        "candidates/2026-12-14/LCX_V39.json"
+      ],
+      "ref_tips": []
+    },
+    {
+      "blob": "c5db0d8ecaccb2dd5218cc701160c6a767688848",
+      "sha256": "d4edcb2487eda74ab93cdb4d5f8e3580377bbd77956c2379f4e860a4188e39b2",
+      "bytes": 445739,
+      "engine": 37,
+      "revision": null,
+      "triggers": 86,
+      "scripted": 76,
+      "occurrences": [
+        {
+          "commit": "a3555a2aff4747645a8ad409a51f482628c8b4a4",
+          "date": "2026-11-28",
+          "summary": "Candidate 6.4.6: native actor discovery and capsule freshness",
+          "path": "candidates/2026-11-28/LCX.json"
+        }
+      ],
+      "paths": [
+        "candidates/2026-11-28/LCX.json"
+      ],
+      "ref_tips": []
+    },
+    {
+      "blob": "e94504e9049df3b581c3558ec433ddf5e45fd7f5",
+      "sha256": "83e8a50f5608cb266273ed200cd8180ebafe030accd62c387dcdba4656e8c6a3",
+      "bytes": 469654,
+      "engine": 38,
+      "revision": 7,
+      "triggers": 86,
+      "scripted": 76,
+      "occurrences": [
+        {
+          "commit": "a3555a2aff4747645a8ad409a51f482628c8b4a4",
+          "date": "2026-11-28",
+          "summary": "Candidate 6.4.6: native actor discovery and capsule freshness",
+          "path": "candidates/2026-11-28/LCX_Alpha_38_7.json"
+        }
+      ],
+      "paths": [
+        "candidates/2026-11-28/LCX_Alpha_38_7.json"
+      ],
+      "ref_tips": []
+    },
+    {
+      "blob": "a47239283f89391c2af2b0ca0eef887d9924b527",
+      "sha256": "7de667c087e172a1e92f66177b1c352c9535d4d4b66f26a6e200bbe14df3dd91",
+      "bytes": 441908,
+      "engine": 37,
+      "revision": null,
+      "triggers": 86,
+      "scripted": 76,
+      "occurrences": [
+        {
+          "commit": "9f32bacda69c421d1bc547d3bca268b2eb326190",
+          "date": "2026-11-28",
+          "summary": "Candidate 6.4.5: eager forecast lifecycle and overlap repairs",
+          "path": "candidates/2026-11-28/LCX.json"
+        }
+      ],
+      "paths": [
+        "candidates/2026-11-28/LCX.json"
+      ],
+      "ref_tips": []
+    },
+    {
+      "blob": "751481dfb34f8d1f5af3e7d6ea4e27c2a1093f40",
+      "sha256": "f9069b7c993dc83d9ee92beb99442ae95860a9c0a99644da3af3a666df8edb2e",
+      "bytes": 465823,
+      "engine": 38,
+      "revision": 7,
+      "triggers": 86,
+      "scripted": 76,
+      "occurrences": [
+        {
+          "commit": "9f32bacda69c421d1bc547d3bca268b2eb326190",
+          "date": "2026-11-28",
+          "summary": "Candidate 6.4.5: eager forecast lifecycle and overlap repairs",
+          "path": "candidates/2026-11-28/LCX_Alpha_38_7.json"
+        }
+      ],
+      "paths": [
+        "candidates/2026-11-28/LCX_Alpha_38_7.json"
+      ],
+      "ref_tips": []
+    },
+    {
+      "blob": "23889f0aaff335def151707663e74288b6acdbb2",
+      "sha256": "b8c3efb58059ac8b57605b249d693f2dde035f2ff28fb67f4700bd0bab1635ee",
+      "bytes": 438492,
+      "engine": 37,
+      "revision": null,
+      "triggers": 86,
+      "scripted": 76,
+      "occurrences": [
+        {
+          "commit": "c326fd7f7af41c1d07fa6746926fbf4648607ee6",
+          "date": "2026-11-28",
+          "summary": "Candidate 6.4.4: live battery reliability follow-up",
+          "path": "candidates/2026-11-28/LCX.json"
+        }
+      ],
+      "paths": [
+        "candidates/2026-11-28/LCX.json"
+      ],
+      "ref_tips": []
+    },
+    {
+      "blob": "2b91bb692bec20189a3cbc8bccad9128f13609b4",
+      "sha256": "b19344b77654e1c82e6441fbba9a1d899d347875c879bc0b83720513b451e15f",
+      "bytes": 462407,
+      "engine": 38,
+      "revision": 7,
+      "triggers": 86,
+      "scripted": 76,
+      "occurrences": [
+        {
+          "commit": "c326fd7f7af41c1d07fa6746926fbf4648607ee6",
+          "date": "2026-11-28",
+          "summary": "Candidate 6.4.4: live battery reliability follow-up",
+          "path": "candidates/2026-11-28/LCX_Alpha_38_7.json"
+        }
+      ],
+      "paths": [
+        "candidates/2026-11-28/LCX_Alpha_38_7.json"
+      ],
+      "ref_tips": []
+    },
+    {
+      "blob": "1f20fc2e62d5ef126886714d91ef4304ba921f87",
+      "sha256": "143be57455f685dd9da1c6daf74ade1acc3b05d8cd0201e963deefdb47c233f6",
+      "bytes": 435703,
+      "engine": 37,
+      "revision": null,
+      "triggers": 86,
+      "scripted": 76,
+      "occurrences": [
+        {
+          "commit": "d77326f24f1f2c2f150cf29bd1c6ddf907af3420",
+          "date": "2026-11-28",
+          "summary": "Convert idle polling to recoverable event-driven scheduling",
+          "path": "candidates/2026-11-28/LCX.json"
+        }
+      ],
+      "paths": [
+        "candidates/2026-11-28/LCX.json"
+      ],
+      "ref_tips": []
+    },
+    {
+      "blob": "05c7bdd57338b264cfe65c5d705e4ca7c82f1085",
+      "sha256": "0c8f3652ffb85b7d192063d3db4f40f98208ed734e0e0331451a3c01f11626cc",
+      "bytes": 459466,
+      "engine": 38,
+      "revision": 7,
+      "triggers": 86,
+      "scripted": 76,
+      "occurrences": [
+        {
+          "commit": "d77326f24f1f2c2f150cf29bd1c6ddf907af3420",
+          "date": "2026-11-28",
+          "summary": "Convert idle polling to recoverable event-driven scheduling",
+          "path": "candidates/2026-11-28/LCX_Alpha_38_7.json"
+        }
+      ],
+      "paths": [
+        "candidates/2026-11-28/LCX_Alpha_38_7.json"
+      ],
+      "ref_tips": []
+    },
+    {
+      "blob": "715777c317ecd8621e2171761892add788d3a26d",
+      "sha256": "cea82ce3c5f86a1c5143d7959d34324a003371ff299d7b8831d79554226aab87",
+      "bytes": 427909,
+      "engine": 37,
+      "revision": null,
+      "triggers": 84,
+      "scripted": 76,
+      "occurrences": [
+        {
+          "commit": "c2684b9bc446eff9dc20e3fb18a2a86fdf87fd30",
+          "date": "2026-11-28",
+          "summary": "Port Fallout readback refinements and integrate native array refresh contract",
+          "path": "candidates/2026-11-28/LCX.json"
+        }
+      ],
+      "paths": [
+        "candidates/2026-11-28/LCX.json"
+      ],
+      "ref_tips": []
+    },
+    {
+      "blob": "03de1a9d59c18c0ebee425ae4d1056996466dfb2",
+      "sha256": "0995a875e1a53ba2f811794f3665ef731000bde53b7e70912b0c4ada3f4777ef",
+      "bytes": 450844,
+      "engine": 38,
+      "revision": 7,
+      "triggers": 84,
+      "scripted": 76,
+      "occurrences": [
+        {
+          "commit": "c2684b9bc446eff9dc20e3fb18a2a86fdf87fd30",
+          "date": "2026-11-28",
+          "summary": "Port Fallout readback refinements and integrate native array refresh contract",
+          "path": "candidates/2026-11-28/LCX_Alpha_38_7.json"
+        }
+      ],
+      "paths": [
+        "candidates/2026-11-28/LCX_Alpha_38_7.json"
+      ],
+      "ref_tips": []
+    },
+    {
+      "blob": "3a0c2d6d6acdf519a93069d300412b673b22efa1",
+      "sha256": "f86b1e7b364232075bfb59828ba36a0accbe63185d3c44396c50cfd8fd5cb505",
+      "bytes": 426080,
+      "engine": 37,
+      "revision": null,
+      "triggers": 84,
+      "scripted": 76,
+      "occurrences": [
+        {
+          "commit": "99ce630ac9a6785bafa20c6e4120d0c0c028770e",
+          "date": "2026-11-28",
+          "summary": "Add reconciled Alpha 38.7 review candidate and legacy-shaped comparison export",
+          "path": "candidates/2026-11-28/LCX.json"
+        }
+      ],
+      "paths": [
+        "candidates/2026-11-28/LCX.json"
+      ],
+      "ref_tips": []
+    },
+    {
+      "blob": "f3b8ac18e566fd7b0773d3cd8385921ea9634faf",
+      "sha256": "4888cdcfa4a2d104a01e518b284f6bf2e76b8c46143f2a28cabbbd7f72eed05b",
+      "bytes": 449015,
+      "engine": 38,
+      "revision": 7,
+      "triggers": 84,
+      "scripted": 76,
+      "occurrences": [
+        {
+          "commit": "99ce630ac9a6785bafa20c6e4120d0c0c028770e",
+          "date": "2026-11-28",
+          "summary": "Add reconciled Alpha 38.7 review candidate and legacy-shaped comparison export",
+          "path": "candidates/2026-11-28/LCX_Alpha_38_7.json"
+        }
+      ],
+      "paths": [
+        "candidates/2026-11-28/LCX_Alpha_38_7.json"
+      ],
+      "ref_tips": []
+    },
+    {
+      "blob": "04d71291f5fb32a0d9a678961620f0ddb862af45",
+      "sha256": "083f21fa764b37be4d836d084074fa51ed4648c1f0c45349e044a42fbb3773a8",
+      "bytes": 437818,
+      "engine": 37,
+      "revision": null,
+      "triggers": 88,
+      "scripted": 83,
+      "occurrences": [
+        {
+          "commit": "2df66c73a2a1738612c29deb792314b52241ae1b",
+          "date": "2026-11-22",
+          "summary": "Merge 2e03d400c8f9bfe88b93463214a2938bd1df7801 into 992013ce961b5f6ee84001170461b4eacb7afe95",
+          "path": "LCX.json"
+        },
+        {
+          "commit": "2e03d400c8f9bfe88b93463214a2938bd1df7801",
+          "date": "2026-11-17",
+          "summary": "Preserve excess initial native-day catch-up as pending LCX time debt",
+          "path": "LCX.json"
+        }
+      ],
+      "paths": [
+        "LCX.json"
+      ],
+      "ref_tips": [
+        "refs/heads/lcx/native-clock-compat-2026-11",
+        "refs/pull/1/head",
+        "refs/pull/1/merge"
+      ]
+    },
+    {
+      "blob": "17d230c23d9f5d9347ae716cee58b6ef31b62dc9",
+      "sha256": "010204998bb1e56d579822ee9deca08e0a2ffcf15bfaaa9053bf9c96a2fdd723",
+      "bytes": 428518,
+      "engine": 37,
+      "revision": null,
+      "triggers": 88,
+      "scripted": 83,
+      "occurrences": [
+        {
+          "commit": "1f52a899d57aef9878257e54ddf646ff933b7184",
+          "date": "2026-11-21",
+          "summary": "Merge 89d0e0d02fcab1c07bfcf61ce9040cb36f22efd2 into 992013ce961b5f6ee84001170461b4eacb7afe95",
+          "path": "LCX.json"
+        },
+        {
+          "commit": "89d0e0d02fcab1c07bfcf61ce9040cb36f22efd2",
+          "date": "2026-11-21",
+          "summary": "Prepare draft prerelease notes for obstacle-gated positive practice preview",
+          "path": "LCX.json"
+        },
+        {
+          "commit": "93469de9ffe1a18cb5f95f6d45f840f34ada11fa",
+          "date": "2026-11-21",
+          "summary": "Match LCX native player-scoped attribution trigger names in regression tests",
+          "path": "LCX.json"
+        },
+        {
+          "commit": "3a9c586fdeec39fbee3a68d60aae033ce2a639c4",
+          "date": "2026-11-21",
+          "summary": "Correct deduplication assertion to match practice registry implementation",
+          "path": "LCX.json"
+        },
+        {
+          "commit": "9aeb818f730c26c18a7e229df7a8321cf0c3adff",
+          "date": "2026-11-21",
+          "summary": "Add static regression checks for native attribution and positive practice continuity",
+          "path": "LCX.json"
+        },
+        {
+          "commit": "81d55450e8e356d4601115bafe5781c3b9839db8",
+          "date": "2026-11-21",
+          "summary": "Retrieve relevant practice alongside demonstrated capabilities without multiplayer private-data leakage",
+          "path": "LCX.json"
+        }
+      ],
+      "paths": [
+        "LCX.json"
+      ],
+      "ref_tips": [
+        "refs/heads/feature/obstacle-gated-positive-capabilities",
+        "refs/pull/2/head",
+        "refs/pull/2/merge"
+      ]
+    },
+    {
+      "blob": "2d486da39b6663dff5b44ff8316c90c7132312d1",
+      "sha256": "b1abbe2a8a667b3cc63f7656d632eb2e59092d315dd5ce589a4ee7861a665909",
+      "bytes": 428169,
+      "engine": 37,
+      "revision": null,
+      "triggers": 88,
+      "scripted": 83,
+      "occurrences": [
+        {
+          "commit": "40830f3e08582f9cdce054ab4a8a4fda97678943",
+          "date": "2026-11-21",
+          "summary": "Document tournament decision, practice evidence contract, and multiplayer regression matrix",
+          "path": "LCX.json"
+        },
+        {
+          "commit": "abbcd799e88f13c972366fd05d46d936d26fc6ad",
+          "date": "2026-11-21",
+          "summary": "Persist confirmed failed attempts as idempotent positive practice alongside successful capabilities",
+          "path": "LCX.json"
+        }
+      ],
+      "paths": [
+        "LCX.json"
+      ],
+      "ref_tips": []
+    },
+    {
+      "blob": "6e89114481bab4bf3b5ac523252e5bca9f34a897",
+      "sha256": "2e322b66d614980389c14ba4c5e54e136ce5c85a69e39f38a8261e564f8f47eb",
+      "bytes": 426868,
+      "engine": 37,
+      "revision": null,
+      "triggers": 88,
+      "scripted": 83,
+      "occurrences": [
+        {
+          "commit": "cb97db73257ee6ebfdce881da40e0077e079ae72",
+          "date": "2026-11-21",
+          "summary": "Document native player-scoped attribution and unresolved script actor-ID boundary",
+          "path": "LCX.json"
+        },
+        {
+          "commit": "990c6c2617263dffa29ff2ddc1a523be3a6461da",
+          "date": "2026-11-21",
+          "summary": "Document LCX design tournament, LC lessons, integration, and regression matrix",
+          "path": "LCX.json"
+        },
+        {
+          "commit": "a9deff093af0a0b3707fb63025321d5fd122fe09",
+          "date": "2026-11-21",
+          "summary": "Add obstacle gate and privacy-aware positive capability continuity",
+          "path": "LCX.json"
+        }
+      ],
+      "paths": [
+        "LCX.json"
+      ],
+      "ref_tips": []
+    },
+    {
+      "blob": "292e3f9d79a95c7d930ca2999f7e2b20dc1cae6d",
+      "sha256": "c37871178cbc5cf7f4cceeb2db7fc0ba91e4eb4bf5a9febd7f1204ded11fa32d",
+      "bytes": 437624,
+      "engine": 37,
+      "revision": null,
+      "triggers": 88,
+      "scripted": 83,
+      "occurrences": [
+        {
+          "commit": "cb1876a02f80e7c5a75740ba29bdd2243d489a63",
+          "date": "2026-11-17",
+          "summary": "Add native Voyage time compatibility bridge to LCX (preview)",
+          "path": "LCX.json"
+        }
+      ],
+      "paths": [
+        "LCX.json"
+      ],
+      "ref_tips": []
+    }
+  ]
+}
